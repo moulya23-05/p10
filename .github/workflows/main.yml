@@ -18,6 +18,6 @@ jobs:
       python-version: '3.12'
 
    - name: Run Python File
-     run: python app.py
+     run: python .github/workflows/app.py
    
 
