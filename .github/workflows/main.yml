@@ -1,4 +1,4 @@
-name:  Devops pipeline
+name:  Devopes pipeline
 
 on: 
  push:
